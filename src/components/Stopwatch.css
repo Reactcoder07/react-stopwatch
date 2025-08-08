@@ -1,0 +1,48 @@
+
+.stopwatch{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 5px solid;
+    border-radius: 5px;
+    background-color: rgb(173, 243, 229);
+    padding: 30px;
+}
+.display{
+    font-size: 5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: hsl(0, 0%, 3%);
+    text-shadow: 2px 2px 2px hsla(0, 0%, 0%, 0.75);
+    margin-bottom: 50px;
+}
+.controls button{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 5px;
+    min-width: 125px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: rgb(11, 11, 11);
+    transition: background-color 0.5s ease;
+}
+.start-button{
+    background-color: hsl(301, 100%, 40%);
+}
+.start-button:hover{
+    background-color: hwb(305 11% 13%);
+}
+.stop-button{
+    background-color: hsl(70, 90%, 50%);
+}
+.stop-button:hover{
+    background-color: hsl(69, 96%, 57%);
+}
+.reset-button{
+    background-color: hsl(13, 91%, 41%);
+}
+.reset-button:hover{
+    background-color: hsl(10, 80%, 50%);
+}
